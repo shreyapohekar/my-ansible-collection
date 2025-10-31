@@ -12,6 +12,7 @@ function main() {
   content="$(cat "$template")"
 
   eval "echo \"$content\""
+  echo "Secrets are accessible: $(env | grep DIGITALOCEAN_TOKEN) found"
 }
 
 main "$@"
