@@ -17,13 +17,13 @@ jmespath = "^1.0.1"
 setuptools = "70.1.0"
 
 [tool.poetry.group.dev.dependencies]
-ansible-lint = { version = "^6.22.2", markers = "platform_system != 'Windows'" }
-black = "^24.4.2"
-pre-commit = "^3.7.1"
-pylint = "^3.2.3"
-pytest = "^8.2.2"
-antsibull-changelog = "^0.29.0"
-antsibull-docs = "^2.11.0"
+ansible-lint = { version = "^25.9.2", markers = "platform_system != 'Windows'" }
+black = "^25.9.0"
+pre-commit = "^4.3.0"
+pylint = "^4.0.2"
+pytest = "^8.4.2"
+antsibull-changelog = "^0.34.0"
+antsibull-docs = "^2.21.0"
 autopep8 = "^2.3.1"
 
 [build-system]
