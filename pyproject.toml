@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "digitalocean"
-version = "0.0.1"
+version = "0.0.2"
 description = "Ansible DigitalOcean Collection"
 authors = ["Mark Mercado <mmercado@digitalocean.com>", "Ari Kalfus <akalfus@digitalocean.com>"]
 license = "GPL-3.0"
